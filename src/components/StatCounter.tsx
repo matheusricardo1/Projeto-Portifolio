@@ -6,47 +6,39 @@ export function StatCounter({
   value,
   suffix = "",
   label,
+  active = true,
 }: {
   value: string;
   suffix?: string;
   label: string;
+  active?: boolean;
 }) {
   const target = Number(value);
   const isNumeric = !Number.isNaN(target);
-  const ref = useRef<HTMLDivElement>(null);
   const [display, setDisplay] = useState(isNumeric ? 0 : value);
+  const startedRef = useRef(false);
 
   useEffect(() => {
-    if (!isNumeric) return;
-    const el = ref.current;
-    if (!el) return;
+    if (!isNumeric || !active || startedRef.current) return;
+    startedRef.current = true;
 
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (!entry.isIntersecting) return;
-        observer.disconnect();
+    const duration = 900;
+    const start = performance.now();
+    let raf: number;
 
-        const duration = 900;
-        const start = performance.now();
+    const tick = (now: number) => {
+      const progress = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      setDisplay(Math.round(eased * target));
+      if (progress < 1) raf = requestAnimationFrame(tick);
+    };
 
-        const tick = (now: number) => {
-          const progress = Math.min((now - start) / duration, 1);
-          const eased = 1 - Math.pow(1 - progress, 3);
-          setDisplay(Math.round(eased * target));
-          if (progress < 1) requestAnimationFrame(tick);
-        };
-
-        requestAnimationFrame(tick);
-      },
-      { threshold: 0.4 }
-    );
-
-    observer.observe(el);
-    return () => observer.disconnect();
-  }, [isNumeric, target]);
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [isNumeric, active, target]);
 
   return (
-    <div ref={ref}>
+    <div>
       <div className="font-mono text-3xl font-semibold text-foreground sm:text-4xl">
         {display}
         {suffix}

@@ -5,53 +5,54 @@ export const profile = {
   location: "Manaus, Amazonas, Brasil",
   education: "4º período de Engenharia de Software — UFAM",
   email: "matheusricardo164@gmail.com",
+  whatsapp: "https://wa.me/5592992213364",
   linkedin: "https://www.linkedin.com/in/matheusricardo1",
   github: "https://github.com/",
   photo: "/matheus.png",
-  headline: "Código que vai pra produção. Não fica no localhost.",
-  subline: "TypeScript de ponta a ponta. Arquitetura que aguenta escala.",
+  headline: "Desenvolvedor Full Stack com foco em sistemas feitos para durar.",
+  subline: "TypeScript de ponta a ponta, com arquitetura orientada a escalabilidade.",
   intro:
-    "20 anos, cursando Engenharia de Software na UFAM. Ainda não tive uma vaga formal de mercado — mas sou sócio de uma empresa de software e já construí 4 produtos reais, do zero, rodando com pagamento de verdade.",
+    "Estudante de Engenharia de Software na UFAM e sócio-fundador da Rios do Norte, empresa de software. 4 sistemas desenvolvidos do zero, construídos com Clean Architecture, Arquitetura Hexagonal e DDD, incluindo integração de pagamentos via Pix/cartão.",
   openToInternship: "Em busca de estágio em desenvolvimento de software",
   about:
-    "Comecei programando por curiosidade, aos 12 anos, mexendo em game engines. Hoje sou sócio de uma empresa de software, a Rios do Norte, e curso Engenharia de Software na UFAM. No meio do caminho: IFAM, C, Django, um PIBIC Júnior, três projetos pagos ainda estudante, um primeiro emprego, e uma virada de chave — de \"fazer funcionar\" pra \"construir pra durar\".",
+    "Comecei a programar aos 12 anos, mexendo em game engines por curiosidade. Passei no ensino médio técnico em Informática no IFAM Manacapuru, estudei C, depois Django, fui convidado por um professor para um PIBIC Júnior (iniciação científica) e tive minha primeira vaga formal como Desenvolvedor Júnior Django. Hoje sou sócio da Rios do Norte, empresa de software que fundei com um colega, onde aprendi a tirar um projeto do zero até o cliente pagando. Também curso Engenharia de Software na UFAM. Sei o que consigo construir sozinho — agora quero aprender o que só um time mais experiente ensina, e é por isso que busco um estágio.",
   aboutLong:
-    "Minha trajetória não começou com um bootcamp ou uma faculdade — começou com curiosidade por jogos aos 12 anos. Foi no IFAM, num curso técnico integrado e puxado, que essa curiosidade virou vontade séria de ser desenvolvedor. De lá pra cá: C, HTML/CSS, um PIBIC Júnior estudando Django, os primeiros projetos pagos ainda no ensino médio, meu primeiro emprego formal, e a construção de uma empresa — a Rios do Norte — ao lado do meu sócio. No caminho, deixei de pensar só em \"como fazer funcionar\" e passei a estudar como construir sistemas que aguentam escala, falha e tempo: Clean Architecture, DDD, filas, concorrência, CI/CD, Kubernetes. Hoje, aos 20 anos, ainda estou no começo — e é exatamente por isso que busco um estágio: quero aprender com equipes mais experientes enquanto sigo construindo.",
+    "Comecei a programar aos 12 anos por curiosidade, mexendo em game engines. Passei no ensino médio técnico em Informática no IFAM Manacapuru, depois vieram a linguagem C, Django, um convite de um professor para um PIBIC Júnior e minha primeira vaga formal, como Desenvolvedor Júnior Django. Junto com um colega, fundei a Rios do Norte, empresa de software onde aprendi a tirar um projeto do zero até o cliente pagando, aplicando Clean Architecture, Arquitetura Hexagonal e DDD. Também curso Engenharia de Software na UFAM. Sei o que consigo construir sozinho, numa empresa de dois sócios — agora quero aprender o que só um time mais experiente pode me ensinar. É por isso que busco um estágio.",
   journey: [
     {
       period: "12–15 anos",
-      title: "Curiosidade vira caminho",
+      title: "Como tudo começou",
       description:
-        "Primeiro contato com desenvolvimento brincando com game engines. Depois, o ensino técnico integrado no IFAM — puxado, com quase 20 disciplinas por ano — foi onde a curiosidade virou vontade de ser desenvolvedor de verdade.",
+        "Comecei a mexer em programação por curiosidade, com game engines. Passei no ensino médio técnico em Informática no IFAM Manacapuru, e decidi que queria ser desenvolvedor de verdade.",
     },
     {
       period: "2022–2023",
-      title: "Dos fundamentos ao primeiro dinheiro como dev",
+      title: "Primeiros passos e primeiros projetos",
       description:
-        "Comecei a programar sério em C, me destacando na turma. Descobri desenvolvimento web (HTML/CSS), entrei num PIBIC Júnior estudando Django, e paguei minhas primeiras contas desenvolvendo três projetos para colegas de curso.",
+        "Estudei C, depois HTML e CSS. Fui convidado por um professor para um PIBIC Júnior com Django e fiz meus três primeiros projetos pagos, para colegas de curso, ainda no ensino médio.",
     },
     {
       period: "2024",
-      title: "Sociedade e universidade",
+      title: "Sociedade e faculdade",
       description:
-        "Comecei a construir sistemas maiores com Harner, hoje meu sócio — eu no backend com Django, ele no frontend com React. No mesmo ano, fui aprovado em Engenharia de Software na UFAM.",
+        "Comecei a trabalhar com Rayner, hoje meu sócio, e fui aprovado em Engenharia de Software na UFAM.",
     },
     {
       period: "2024–2025",
-      title: "Primeiro emprego e virada técnica",
+      title: "Primeiro emprego",
       description:
-        "Consegui meu primeiro trabalho formal como Dev Júnior Django. Migrei de Django para o ecossistema TypeScript (Express, depois NestJS) e mergulhei em Clean Architecture, DDD, sistemas distribuídos, filas, CI/CD, Kubernetes e Terraform.",
+        "Consegui minha primeira vaga formal, como Desenvolvedor Júnior Django. Depois migrei para TypeScript e NestJS, e comecei a estudar Clean Architecture, Arquitetura Hexagonal e DDD.",
     },
     {
       period: "2025–2026",
-      title: "Rios do Norte e o presente",
+      title: "Rios do Norte e hoje",
       description:
-        "Estruturei com Harner a Rios do Norte, nossa empresa de software — hoje penso em produto, arquitetura e negócio, não só em código. Aos 20 anos, no 4º período da UFAM, busco um estágio para aprender com times mais experientes.",
+        "Fundei a Rios do Norte com Rayner. Aprendi bastante construindo do zero, mas uma empresa de dois sócios tem limite. Estou no 4º período da UFAM e busco um estágio para aprender com profissionais mais experientes.",
     },
   ],
   stats: [
-    { value: "4", label: "produtos reais construídos" },
-    { value: "3", label: "em produção, com Pix/cartão ativo" },
+    { value: "4", label: "sistemas desenvolvidos" },
+    { value: "3", label: "com integração de pagamentos Pix/cartão" },
     { value: "20", label: "anos · 4º período de Eng. de Software" },
   ],
   skills: [

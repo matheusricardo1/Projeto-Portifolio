@@ -6,15 +6,22 @@ export function Reveal({
   children,
   delay = 0,
   className = "",
+  active,
 }: {
   children: ReactNode;
   delay?: number;
   className?: string;
+  active?: boolean;
 }) {
   const ref = useRef<HTMLDivElement>(null);
-  const [visible, setVisible] = useState(false);
+  const [visible, setVisible] = useState(active ?? false);
 
   useEffect(() => {
+    if (active !== undefined) {
+      setVisible(active);
+      return;
+    }
+
     const el = ref.current;
     if (!el) return;
 
@@ -30,7 +37,7 @@ export function Reveal({
 
     observer.observe(el);
     return () => observer.disconnect();
-  }, []);
+  }, [active]);
 
   return (
     <div

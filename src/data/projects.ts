@@ -10,6 +10,7 @@ export type Project = {
   description: string;
   stack: string[];
   deployUrl?: string;
+  demoUrl?: string;
   githubUrl?: string;
   featured: boolean;
   year: string;
@@ -37,6 +38,7 @@ export const projects: Project[] = [
       "Sistema de pedidos e PDV completo: cliente monta o pedido sem login, paga Pix via Mercado Pago, acompanha o status por WhatsApp — cozinha, salão e caixa sincronizados em tempo quase real. Modelagem de domínio com DDD e comunicação assíncrona entre módulos.",
     stack: ["NestJS", "Prisma", "Next.js", "Mercado Pago", "DDD", "Arquitetura Hexagonal"],
     deployUrl: "https://riosmenu.riosdonorte.com.br",
+    demoUrl: "https://demo-riosmenu.riosdonorte.com.br/",
     featured: true,
     year: "2026",
     media: [{ type: "image", src: "/riosmenu.png" }],

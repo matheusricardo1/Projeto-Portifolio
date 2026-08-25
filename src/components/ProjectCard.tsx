@@ -81,6 +81,18 @@ export function ProjectCard({
               <span aria-hidden>↗</span>
             </a>
           )}
+          {project.demoUrl && (
+            <a
+              href={project.demoUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={(e) => e.stopPropagation()}
+              className="inline-flex items-center gap-1.5 text-sm font-medium text-accent transition-transform hover:translate-x-0.5"
+            >
+              Ver demo
+              <span aria-hidden>↗</span>
+            </a>
+          )}
           {project.githubUrl && (
             <a
               href={project.githubUrl}

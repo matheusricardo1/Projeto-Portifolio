@@ -12,12 +12,12 @@ export const profile = {
   headline: "Desenvolvedor Full Stack com foco em sistemas feitos para durar.",
   subline: "TypeScript de ponta a ponta, com arquitetura orientada a escalabilidade.",
   intro:
-    "Estudante de Engenharia de Software na UFAM e sócio-fundador da Rios do Norte, empresa de software. 4 sistemas desenvolvidos do zero, construídos com Clean Architecture, Arquitetura Hexagonal e DDD, incluindo integração de pagamentos via Pix/cartão.",
+    "Estudante de Engenharia de Software na UFAM e cofundador de uma software house. 4 sistemas desenvolvidos do zero, construídos com Clean Architecture, Arquitetura Hexagonal e DDD, incluindo integração de pagamentos via Pix/cartão.",
   openToInternship: "Em busca de estágio em desenvolvimento de software",
   about:
-    "Sou desenvolvedor full stack e sócio da Rios do Norte, empresa de software que fundei com um colega. Lá, aplico Clean Architecture, Arquitetura Hexagonal e DDD para construir sistemas que vão do zero até o cliente pagando. Também curso o 4º período de Engenharia de Software na UFAM. Sei o que consigo construir sozinho, numa empresa de dois sócios — agora quero aprender o que só um time mais experiente ensina, e é por isso que busco um estágio.",
+    "Sou desenvolvedor full stack e cofundador de uma software house, onde aplico Clean Architecture, Arquitetura Hexagonal e DDD para construir sistemas que vão do zero até o cliente pagando. Também curso o 4º período de Engenharia de Software na UFAM. Já sei entregar software de ponta a ponta com autonomia; agora busco um estágio para somar essa experiência prática ao que só um time mais experiente ensina.",
   aboutLong:
-    "Comecei a programar aos 12 anos por curiosidade, mexendo em game engines. Passei no ensino médio técnico em Informática no IFAM Manacapuru, depois vieram a linguagem C, Django, um convite de um professor para um PIBIC Júnior e minha primeira vaga formal, como Desenvolvedor Júnior Django. Junto com um colega, fundei a Rios do Norte, empresa de software onde aprendi a tirar um projeto do zero até o cliente pagando, aplicando Clean Architecture, Arquitetura Hexagonal e DDD. Também curso Engenharia de Software na UFAM. Sei o que consigo construir sozinho, numa empresa de dois sócios — agora quero aprender o que só um time mais experiente pode me ensinar. É por isso que busco um estágio.",
+    "Comecei a programar aos 12 anos por curiosidade, mexendo em game engines. Passei no ensino médio técnico em Informática no IFAM Manacapuru, depois vieram a linguagem C, Django, um convite de um professor para um PIBIC Júnior e minha primeira vaga formal, como Desenvolvedor Júnior Django. Migrei para TypeScript e NestJS e me aprofundei em Clean Architecture, Arquitetura Hexagonal e DDD — hoje aplico tudo isso como cofundador de uma software house, tirando projetos do zero até o cliente pagando. Também curso Engenharia de Software na UFAM. Já sei entregar software com autonomia; agora quero somar essa experiência ao que um time mais experiente pode me ensinar, e é por isso que busco um estágio.",
   journey: [
     {
       period: "12–15 anos",
@@ -35,7 +35,7 @@ export const profile = {
       period: "2024",
       title: "Sociedade e faculdade",
       description:
-        "Comecei a trabalhar com Rayner, hoje meu sócio, e fui aprovado em Engenharia de Software na UFAM.",
+        "Comecei a trabalhar com um colega de longa data e fui aprovado em Engenharia de Software na UFAM.",
     },
     {
       period: "2024–2025",
@@ -45,9 +45,9 @@ export const profile = {
     },
     {
       period: "2025–2026",
-      title: "Rios do Norte e hoje",
+      title: "Cofundador e hoje",
       description:
-        "Fundei a Rios do Norte com Rayner. Aprendi bastante construindo do zero, mas uma empresa de dois sócios tem limite. Estou no 4º período da UFAM e busco um estágio para aprender com profissionais mais experientes.",
+        "Cofundei uma software house, onde levo sistemas do zero até o cliente pagando. Estou no 4º período da UFAM e busco um estágio para crescer ao lado de um time mais experiente.",
     },
   ],
   stats: [
